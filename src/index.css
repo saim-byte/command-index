@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, Consolas, monospace;
+
+  /* Warm dark palette */
+  --color-page: #181715;
+  --color-nav: #151412;
+  --color-hero: #221e1a;
+  --color-footer: #1e1b18;
+  --color-surface: #23211e;
+  --color-control: #2a2723;
+  --color-line: #39342e;
+  --color-heading: #f4eee5;
+  --color-body: #bdb4a8;
+  --color-tertiary: #a79e91;
+  --color-accent: #e4a082;
+  --color-accent-strong: #e5a182;
+  --color-accent-ink: #291b15;
+  --color-filter-active: #4a3228;
+  --color-filter-active-text: #f6ddcf;
+  --color-tile: #322c26;
+  --color-tile-icon: #d4c3b0;
+
+  /* Terminal */
+  --color-term-body: #141715;
+  --color-term-border: #44483e;
+  --color-term-bar: #212520;
+  --color-term-divider: #33392f;
+  --color-term-dot-1: #a4aa9a;
+  --color-term-dot-2: #777f70;
+  --color-term-dot-3: #5f675a;
+  --color-term-title: #c2c6b9;
+  --color-term-count: #a5ac9d;
+  --color-term-text: #f5f6ee;
+
+  /* Badges */
+  --color-badge-linux-bg: #2a382d;
+  --color-badge-linux-text: #b2cfab;
+  --color-badge-win-bg: #29353f;
+  --color-badge-win-text: #b6ccdb;
+  --color-badge-cross-bg: #373129;
+  --color-badge-cross-text: #d7c7b1;
+  --color-term-linux-bg: #354638;
+  --color-term-linux-text: #bbe0b8;
+  --color-term-win-bg: #344047;
+  --color-term-win-text: #c4d9e5;
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-page);
+  color: var(--color-body);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: rgba(228, 160, 130, 0.28);
+  color: #f4eee5;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #181715;
+}
+::-webkit-scrollbar-thumb {
+  background: #39342e;
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #4a453e;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animate-fade-up {
+  animation: fade-up 0.5s cubic-bezier(0.2, 0.7, 0.3, 1) both;
+}
